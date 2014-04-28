@@ -1,4 +1,6 @@
-## Here is the non-exhaustive list of software supported by the CDS
+## Current list of software supported by the CDS
+
+This list is not yet exhaustive.
 
 For each software there is list of projects. These lists still
 evolve, so do not hesitate to contact the person in charge
