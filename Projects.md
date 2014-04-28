@@ -1,23 +1,44 @@
-- NiLearn (http://nilearn.github.io).
-Contact(s): gael.varoquaux@inria.fr
-Projects: 
+# Here is the non-exhaustive list of software supported by the CDS
 
-- Scikit-Learn (http://scikit-learn.org/).
-Contact(s): alexandre.gramfort@telecom-paristech.fr, gael.varoquaux@inria.fr
-Projects: https://github.com/scikit-learn/scikit-learn/wiki/Google-summer-of-code-(GSOC)-2014
-	
-- MNE (http://martinos.org/mne/).
-Contact(s): alexandre.gramfort@telecom-paristech.fr
-Projects: https://github.com/mne-tools/mne-python/wiki/Paris-Saclay-Software-Project
+For each software there is list of projects. These lists still
+evolve, so do not hesitate to contact the person in charge
+to discuss and create opportunities.
 
-- multiboost (http://www.multiboost.org/).
-Contact(s): balazskegl@gmail.com
-Projects: 
+Before applying you should contact the person in charge
+to get his support.
 
-- wapiti (http://wapiti.limsi.fr).
-Contact(s): Thomas.Lavergne@limsi.fr
-Projects: http://wapiti.limsi.fr/cds.html
+***
 
-- IOKR (https://www.ibisc.univ-evry.fr/en/logiciels_arobas).
-Contact: florence.dalche@ibisc.fr
-Projects: 
+### NiLearn (http://nilearn.github.io).
+- Contact(s): gael.varoquaux@inria.fr
+- Projects: TBD
+
+***
+
+###  Scikit-Learn (http://scikit-learn.org/).
+- Contact(s): alexandre.gramfort@telecom-paristech.fr, gael.varoquaux@inria.fr
+- Projects: https://github.com/scikit-learn/scikit-learn/wiki/Google-summer-of-code-(GSOC)-2014
+
+***
+
+### MNE (http://martinos.org/mne/).
+- Contact(s): alexandre.gramfort@telecom-paristech.fr
+- Projects: https://github.com/mne-tools/mne-python/wiki/Paris-Saclay-Software-Project
+
+***
+
+### multiboost (http://www.multiboost.org/).
+- Contact(s): balazskegl@gmail.com
+- Projects: 
+
+***
+
+### wapiti (http://wapiti.limsi.fr).
+- Contact(s): Thomas.Lavergne@limsi.fr
+- Projects: http://wapiti.limsi.fr/cds.html
+
+***
+
+### IOKR (https://www.ibisc.univ-evry.fr/en/logiciels_arobas).
+- Contact: florence.dalche@ibisc.fr
+- Projects: 
