@@ -29,9 +29,9 @@ to get his support.
 
 ***
 
-### multiboost (http://www.multiboost.org/).
+### MultiBoost (http://www.multiboost.org/).
 - Contact(s): balazskegl@gmail.com
-- Projects: 
+- Projects: http://www.multiboost.org/future
 
 ***
 
