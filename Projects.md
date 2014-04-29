@@ -2,9 +2,9 @@
 
 Note : This list is not yet exhaustive.
 
-For each software there is list of projects. These lists still
+For each software there is a list of potential projects. These lists still
 evolve, so do not hesitate to contact the person in charge
-to discuss and create opportunities.
+to discuss and create new opportunities.
 
 Before applying you should contact the person in charge
 to get his support.
