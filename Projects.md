@@ -47,6 +47,6 @@ to get his support.
 
 ***
 
-### Alvis Suite (https://migale.jouy.inra.fr/redmine/projects/bibliome)
+### Alvis Suite (https://migale.jouy.inra.fr/redmine/projects/bibliome/wiki)
 - Contact: Robert.Bossy@jouy.inra.fr
 - Projects:
