@@ -44,3 +44,9 @@ to get his support.
 ### IOKR (https://www.ibisc.univ-evry.fr/en/logiciels_arobas).
 - Contact: florence.dalche@ibisc.fr
 - Projects: 
+
+***
+
+### Alvis Suite (https://migale.jouy.inra.fr/redmine/projects/bibliome)
+- Contact: Robert.Bossy@jouy.inra.fr
+- Projects:
