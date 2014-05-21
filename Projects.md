@@ -24,7 +24,7 @@ to get his support.
 ***
 
 ### MNE (http://martinos.org/mne/).
-- Contact(s): alexandre.gramfort@telecom-paristech.fr
+- Contact(s): alexandre.gramfort@telecom-paristech.fr, denis.engemann@cea.fr
 - Projects: https://github.com/mne-tools/mne-python/wiki/Paris-Saclay-Software-Project
 
 ***
