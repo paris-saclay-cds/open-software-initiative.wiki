@@ -13,7 +13,7 @@ to get his support.
 
 ### NiLearn (http://nilearn.github.io).
 - Contact(s): gael.varoquaux@inria.fr
-- Projects: TBD
+- Projects: https://github.com/nilearn/nilearn/wiki/Summer-projects
 
 ***
 
