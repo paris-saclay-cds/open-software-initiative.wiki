@@ -1,6 +1,8 @@
-## Current list of software supported by the CDS
+## Current list of software supported by the Paris-Saclay Center for Data Science (CDS)
 
-Note : This list is not yet exhaustive.
+http://www.campus-paris-saclay.fr/CDS
+
+Note : This list of projects is not yet exhaustive.
 
 For each software there is a list of potential projects. These lists still
 evolve, so do not hesitate to contact the person in charge
