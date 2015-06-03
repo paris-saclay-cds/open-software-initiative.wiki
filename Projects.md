@@ -1,8 +1,8 @@
 ## Current list of software supported by the Paris-Saclay Center for Data Science (CDS)
 
-http://www.campus-paris-saclay.fr/CDS
+http://www.datascience-paris-saclay.fr
 
-Note : This list of projects is not yet exhaustive.
+Note : This list of projects is **not exhaustive**.
 
 For each software there is a list of potential projects. These lists still
 evolve, so do not hesitate to contact the person in charge
@@ -21,7 +21,7 @@ to get his support.
 
 ###  Scikit-Learn (http://scikit-learn.org/).
 - Contact(s): alexandre.gramfort@telecom-paristech.fr, gael.varoquaux@inria.fr
-- Projects: https://github.com/scikit-learn/scikit-learn/wiki/Google-summer-of-code-(GSOC)-2014
+- Projects: https://github.com/scikit-learn/scikit-learn/wiki/Google-summer-of-code-(GSOC)-2015
 
 ***
 
@@ -46,15 +46,3 @@ to get his support.
 ### IOKR (https://www.ibisc.univ-evry.fr/en/logiciels_arobas).
 - Contact: florence.dalche@ibisc.fr
 - Projects: 
-
-***
-
-### Alvis Suite (https://migale.jouy.inra.fr/redmine/projects/bibliome/wiki)
-- Contact: Robert.Bossy@jouy.inra.fr
-- Projects:
-
-***
-
-### LinkedWiki (http://www.mediawiki.org/wiki/Extension:LinkedWiki)
-- Contact : Karima.Rafes@inria.fr
-- Projects : Please contact project lead.
