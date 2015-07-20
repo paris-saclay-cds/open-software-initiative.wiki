@@ -30,13 +30,6 @@ to get his support.
 - Projects: https://github.com/mne-tools/mne-python/wiki/Paris-Saclay-Software-Project
 
 ***
-
-### MultiBoost (http://www.multiboost.org/).
-- Contact(s): balazskegl@gmail.com
-- Projects: http://www.multiboost.org/future
-
-***
-
 ### wapiti (http://wapiti.limsi.fr).
 - Contact(s): Thomas.Lavergne@limsi.fr
 - Projects: http://wapiti.limsi.fr/cds.html
