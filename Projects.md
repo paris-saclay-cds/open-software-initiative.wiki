@@ -15,7 +15,7 @@ to get his support.
 
 ### NiLearn (http://nilearn.github.io).
 - Contact(s): gael.varoquaux@inria.fr
-- Projects: https://github.com/nilearn/nilearn/wiki/Summer-projects (joint projects with scikit-learn)
+- Projects: There is no new project this year
 
 ***
 
@@ -27,7 +27,7 @@ to get his support.
 
 ### MNE (http://martinos.org/mne/).
 - Contact(s): alexandre.gramfort@telecom-paristech.fr, denis.engemann@cea.fr
-- Projects: https://github.com/mne-tools/mne-python/wiki/Paris-Saclay-Software-Project
+- Projects: There is no new project this year
 
 ***
 ### wapiti (http://wapiti.limsi.fr).
@@ -38,4 +38,4 @@ to get his support.
 
 ### IOKR (https://www.ibisc.univ-evry.fr/en/logiciels_arobas).
 - Contact: florence.dalche@ibisc.fr
-- Projects: 
+- Projects: There is no new project this year
